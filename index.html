@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ana Heine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html, body {
+    height: 100%;
+    background: #ffffff;
+    color: #1a1a1a;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+  }
+
+  body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 32px 48px;
+    font-size: 17px;
+    font-weight: 400;
+    letter-spacing: 0.02em;
+  }
+
+  header .logo {
+    font-weight: 400;
+  }
+
+  nav {
+    display: flex;
+    gap: 56px;
+  }
+
+  nav a {
+    color: #1a1a1a;
+    text-decoration: none;
+  }
+
+  main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 24px 120px;
+  }
+
+  .message {
+    max-width: 900px;
+    font-size: 22px;
+    letter-spacing: 0.04em;
+    line-height: 2;
+    color: #262626;
+    text-transform: uppercase;
+  }
+
+  .message .spacer {
+    display: block;
+    height: 1em;
+  }
+
+  .wordmark {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 22vw;
+    line-height: 0.8;
+    color: #1a1a1a;
+    white-space: nowrap;
+    padding-left: 2vw;
+    transform: translateY(28%);
+    pointer-events: none;
+    user-select: none;
+  }
+
+  @media (max-width: 700px) {
+    header {
+      padding: 24px 24px;
+      font-size: 14px;
+    }
+    nav { gap: 28px; }
+    .message { font-size: 15px; }
+    .wordmark { font-size: 26vw; }
+  }
+</style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">Ana Heine</div>
+    <nav>
+      <a href="#">Collections</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="message">
+      PAGINA WEB EN DESARROLLO . . .<br>
+      HOLA MAMI, ESTA ES TU PROPIA PÁGINA WEB PROFESIONAL<br>
+      PORQUE TUS PIEZAS MERECEN UN HOGAR TAN BONITO COMO ELLAS.
+      <span class="spacer"></span>
+      PARA QUE EL MUNDO PUEDA VER Y COMPRAR TU TALENTO.<br>
+      CON TODO NUESTRO CARIÑO,<br>
+      LUCIA &amp; JULIA
+    </div>
+  </main>
+
+  <div class="wordmark">Ana Heine</div>
+
+</body>
+</html>
